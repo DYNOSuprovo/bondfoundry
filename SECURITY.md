@@ -20,12 +20,14 @@ These timelines are best-effort targets (not guarantees), grouped by [CVSS v4](h
 
 | Severity (CVSS v4) | Acknowledgement | Triage | Fix or mitigation | Coordinated disclosure |
 | --- | --- | --- | --- | --- |
-| **Critical** (9.0–10.0) | 2 business days | 3 business days | 14 days (emergency release) | Upon fix release (up to 90 days) |
+| **Critical** (9.0–10.0) | 2 business days | 3 business days | 14 days | Upon fix release (up to 90 days) |
 | **High** (7.0–8.9) | 3 business days | 5 business days | 30 days | Upon fix release (up to 90 days) |
 | **Medium** (4.0–6.9) | 3 business days | 10 business days | 60 days | Next regular minor (up to 90 days) |
 | **Low** (0.1–3.9) | 3 business days | 15 business days | Best effort | Next regular minor |
 
-Please use email or **GitHub private vulnerability reporting** (**Security → Advisories → Report a vulnerability**) rather than opening a public issue. Confirmed vulnerabilities are published as **GitHub Security Advisories** (with a CVE requested where applicable).
+Please use email or **GitHub private vulnerability reporting** (**Security → Advisories → Report a vulnerability**) rather than opening a public issue.
+
+Security fixes land on `main` as normal commits, and the changelog records each one. With your permission, we credit you there by your GitHub handle. We agree the timing of any public details with you, following the coordinated disclosure targets above.
 
 ## Supported versions
 
